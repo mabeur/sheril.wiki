@@ -1,6 +1,7 @@
 [[Canon Automatique]]
-Impulsion Electro-Magnétique
-Contre-Mesures
+[[Contre-Mesures|counterMeasures-xxx]]
+[[Impulsion Electro-Magnétique]]
+
 Laser
 Bombe Atomique
 Blindage Ablatif
