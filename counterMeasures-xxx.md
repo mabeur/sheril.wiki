@@ -11,7 +11,7 @@ TBD
 Nom | _Valeur_
 --- | ---
 Seuil Technologique | _100_
-Dommages Spatial | _0_
+Dommage Spatial | _0_
 Dommage Planétaire | _0_
 Protection | _1_
 Fiablitité | _99_
