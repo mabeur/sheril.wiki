@@ -1,6 +1,6 @@
 # Armes
 ### Mono-ressource
-Voie Métallique | Voie Minérale | Voie Organique
+Métallique | Minérale | Organique
 --- | --- | ---
 [[Canon Automatique|autoCanon-xxx]] | [[Contre-Mesures|counterMeasures-xxx]] | [[Impulsion Electro-Magnétique|emp-xxx]]
 [[Blindage Ablatif|ablativArmor-xxx]] | [[Bombe Atomique|aBomb-xxx]] | [[Laser|laser-xxx]]
@@ -20,24 +20,31 @@ Métallique, Minérale et Organique |
 [[Bouclier à Plasma|plasmaShield-xxx]] |
 [[Canon à Plasma|plasmaCanon-xxx]] |
 
-# Maitrise
-Connaissances Métalliques
-Connaissances Minérales
-Connaissances Organiques
-Exploration Métallique et Minérale
-Exploration Minérale et Organique
-Exploration Organique et Métallique
-Savoir Universel
+# Maîtrises
+
+Basique | Intermédiaire | Avancée
+--- | --- | ---
+[[Connaissances Métalliques | met-I]] | [[Exploration Métallique et Minérale|metmin-II]] | [[Savoir Universel | metminorg-III]] 
+[[Connaissances Minérales | min-I]]  | [[Exploration Minérale et Organique | minorg-II]] | 
+[[Connaissances Organiques|org-I]] | [[Exploration Organique et Métallique | orgmet-II]]| 
 
 # Nacelle
-Auxiliaire
-Croiseur
-Destroyer
-Envahisseur
-Patrouilleur
-Patrouilleur
-Patrouilleur
-Station Spatiale
+### Mono-ressource
+Métallique | Minérale | Organique
+--- | --- | ---
+[[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
+
+### Bi-ressource
+Métallique et Minérale | Minérale et Organique | Organique et Métallique
+--- | --- | ---
+[[Auxiliaire|supportHull-xxx]] | [[Destroyer|destroyerHull-xxx]] | [[Envahisseur|invaderHull-xxx]]
+
+### Multi-ressource
+Métallique, Minérale et Organique | 
+--- |
+[[Croiseur|cruiserHull-xxx]] |
+[[Station Spatiale|stationHull-xxx]] |
+
 
 # Support Spatial
 Brouilleur
