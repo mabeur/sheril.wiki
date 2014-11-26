@@ -1,22 +1,22 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `autoCanon-xxx` | arme | _Canon Automatique_ | [[met-I]]
+| `laser-xxx` | arme | _Laser_ | [[min-I]]
 
 
 ### Description
-Héritage des guerres passées, le canon automatique est une arme à feu à fonctionnement automatique utilisant des munitions métalliques. Le calibre des munitions et la cadence de l’arme augmentent avec le niveau de technologie. Le canon automatique est accessible par la voie métallique.
+TBD
 
 ### Caractéristiques
 
 Nom | _Valeur_
 --- | ---
 Seuil Technologique | _100_
-Dommages Spatial | _1_
-Dommages Planétaires | _0_
+Dommage Spatial | _1_
+Dommage Planétaire | _0_
 Protection | _0_
 Fiablitité | _99_
-Coût Métaux | _1_
-Coût Minéraux | _0_
+Coût Métaux | _0_
+Coût Minéraux | _1_
 Coût Organiques | _0_
 Coût Centaures | _1_
 Tonnage | _4_
