@@ -1,1 +1,1 @@
-[Retour à l'accueil](https://github.com/mabeur/sheril/wiki)
+[Retour à l'accueil](https://github.com/mabeur/sheril/wiki/Règle-Sheril)
