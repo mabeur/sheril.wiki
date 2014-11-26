@@ -1,4 +1,4 @@
-Canon Automatique
+[[Canon Automatique]]
 Impulsion Electro-Magnétique
 Contre-Mesures
 Laser
