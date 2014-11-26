@@ -1,26 +1,30 @@
-# Armes
-### Mono-ressource
+### Armes
+**Mono-ressource**
+
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Canon Automatique|autoCanon-xxx]] | [[Contre-Mesures|counterMeasures-xxx]] | [[Impulsion Electro-Magnétique|emp-xxx]]
-[[Blindage Ablatif|ablativArmor-xxx]] | [[Bombe Atomique|aBomb-xxx]] | [[Laser|laser-xxx]]
-[[Blindage Réactif|reactivArmor-xxx]] | [[Bombe Biologique|bBomb-xxx]] | [[Rayon à Particules|beam-xxx]]
+[[Canon Automatique|autoCanon-xxx]] | [[Blindage Ablatif|ablativArmor-xxx]] | [[Blindage Réactif|reactivArmor-xxx]]
+[[Contre-Mesures|counterMeasures-xxx]] | [[Bombe Atomique|aBomb-xxx]] | [[Bombe Biologique|bBomb-xxx]] 
+[[Impulsion Electro-Magnétique|emp-xxx]] | [[Laser|laser-xxx]] | [[Rayon à Particules|beam-xxx]]
 
-### Bi-ressource
+**Bi-ressource**
+
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Bombe à Neutrons|nBomb-xxx]] | [[Canon Electrique|railgun-xxx]] | [[Champ Magnétique|magneticField-xxx]]
-[[Bombe à Hélium|hBomb-xxx]] | [[Nano-réparateurs|nanoRepair-xxx]] | [[Torpille|torpedo-xxx]]
-[[Blindage Réflectif|reflectivArmor-xxx]] | [[Bombe Isotopique|iBomb-xxx]] | [[Missile|missile-xxx]]
+[[Bombe à Neutrons|nBomb-xxx]] | [[Bombe à Hélium|hBomb-xxx]] | [[Blindage Réflectif|reflectivArmor-xxx]] 
+[[Canon Electrique|railgun-xxx]] | [[Nano-réparateurs|nanoRepair-xxx]] | [[Bombe Isotopique|iBomb-xxx]] 
+[[Champ Magnétique|magneticField-xxx]] | [[Torpille|torpedo-xxx]] | [[Missile|missile-xxx]]
 
-### Multi-ressource
+
+**Multi-ressource**
+
 Métallique, Minérale et Organique | 
 --- |
 [[Bombe Isomérique|isomericBomb-xxx]] |
 [[Bouclier à Plasma|plasmaShield-xxx]] |
 [[Canon à Plasma|plasmaCanon-xxx]] |
 
-# Maîtrises
+### Maîtrises
 
 Basique | Intermédiaire | Avancée
 --- | --- | ---
@@ -28,62 +32,72 @@ Basique | Intermédiaire | Avancée
 [[Connaissances Minérales | min-I]]  | [[Exploration Minérale et Organique | minorg-II]] | 
 [[Connaissances Organiques|org-I]] | [[Exploration Organique et Métallique | orgmet-II]]| 
 
-# Nacelle
-### Mono-ressource
+### Nacelle
+**Mono-ressource**
+
 Métallique | Minérale | Organique
 --- | --- | ---
 [[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
 
-### Bi-ressource
+**Bi-ressource**
+
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
 [[Auxiliaire|supportHull-xxx]] | [[Destroyer|destroyerHull-xxx]] | [[Envahisseur|invaderHull-xxx]]
 
-### Multi-ressource
+**Multi-ressource**
+
 Métallique, Minérale et Organique | 
 --- |
 [[Croiseur|cruiserHull-xxx]] |
 [[Station Spatiale|stationHull-xxx]] |
 
 
-# Support Spatial
-Brouilleur
-module d’habitation
-Module de Construction
-module de recherche
-Module de Réparation
-Moteur Ionique
-Nacelle de distorsion
-Réacteur à propulsion inertielle
-Réacteur atomique
-Réacteur diamétrique
-Scanner
-Voile différentielle
-Voile photo-organique
+### Support Spatial
+**Mono-ressource**
 
-# Support Planétaire
-Atelier Met
-Atelier Min
-Atelier Org
-Atelier Spatial
-Carrière
-Centre d’Assemblage
-Centre de régénération
-Centre de Réparation
-Centre de Vitalisation
-Centre d'Incubation
-Dock
-Exploitation
-Laboratoire d’Etudes Minérales
-Laboratoire d’études organiques
-Laboratoire d'Etudes Métalliques
-Matrice de Production Universelle
-Mine
-Observatoire des métaux et minéraux
-Observatoire des minéraux et organiques
-Observatoire des organiques et métaux
-Radar
-Usine MetMin
-Usine MinOrg
-Usine OrgMet
+Métallique | Minérale | Organique
+--- | --- | ---
+[[Moteur Ionique|ionDrive-xxx]] | [[Réacteur atomique|atomicDrive-xxx]] | [[Voile photo-organique|photoOrganicSail-xxx]]
 
+**Bi-ressource**
+
+Métallique et Minérale | Minérale et Organique | Organique et Métallique
+--- | --- | ---
+[[Réacteur diamétrique|diametricDrive-xxx]] | [[Module de Construction|constructionMod-xxx]] | [[Brouilleur|jammer-xxx]]
+[[Scanner|scanner-xxx]] |  | [[Module d’habitation|habitationMod-xxx]]
+[[module de recherche|researchMod-xxx]] |  | 
+
+**Multi-ressource**
+
+Métallique, Minérale et Organique | 
+--- |
+[[Module de Réparation|reparationMod-xxx]] |
+[[Nacelle de distorsion|warpDrive-xxx]] |
+
+
+### Support Planétaire
+**Mono-ressource**
+
+Métallique | Minérale | Organique
+--- | --- | ---
+[[Atelier Met|metShipyard-xxx]] | [[Atelier Min|minShipyard-xxx]] | [[Atelier Org|orgShipyard-xxx]]
+[[Centre de Réparation|metRepaCenter-xxx]] | [[Centre de Vitalisation|minRepaCenter-xxx]] | [[Centre de régénération|orgRepaCenter-xxx]]
+[[Laboratoire d'Etudes Métalliques|metLab-xxx]] | [[Laboratoire d’Etudes Minérales|minLab-xxx]] | [[Laboratoire d’études organiques|orgLab-xxx]]
+[[Mine|metMine-xxx]] | [[Carrière|minMine-xxx]] | [[Exploitation|orgMine-xxx]]
+
+**Bi-ressource**
+
+Métallique et Minérale | Minérale et Organique | Organique et Métallique
+--- | --- | ---
+[[Centre d’Assemblage|metminShipyard-xxx]] | [[Atelier Spatial|minorgShipyard-xxx]] | [[Dock|orgmetShipyard-xxx]]
+[[Observatoire des métaux et minéraux|metminLab-xxx]] | [[Observatoire des minéraux et organiques |minorgLab-xxx]] | [[Observatoire des organiques et métaux|orgmetLab-xxx]]
+[[Usine MetMin|metminFactory-xxx]] | [[Usine MinOrg|minorgFactory-xxx]] | [[Usine OrgMet|orgmetFactory-xxx]]
+ | [[Radar|radar-xxx]] | 
+
+**Multi-ressource**
+
+Métallique, Minérale et Organique | 
+--- |
+[[Centre d'Incubation|metminorgLab-xxx]] |
+[[Matrice de Production Universelle|metminorgShipyard-xxx]] |
