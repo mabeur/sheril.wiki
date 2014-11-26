@@ -1,6 +1,6 @@
-[[Canon Automatique]]
+[[Canon Automatique|autoCanon-xxx]]
 [[Contre-Mesures|counterMeasures-xxx]]
-[[Impulsion Electro-Magnétique]]
+[[Impulsion Electro-Magnétique|emp-xxx]]
 
 Laser
 Bombe Atomique
