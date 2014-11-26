@@ -17,7 +17,7 @@ Protection | _0_
 Fiablitité | _99_
 Coût Métaux | _0_
 Coût Minéraux | _0_
-Coût Organiques | _0_
+Coût Organiques | _1_
 Coût Centaures | _1_
 Tonnage | _4_
 
