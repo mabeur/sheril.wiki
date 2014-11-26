@@ -11,8 +11,8 @@ Héritage des guerres passées, le canon automatique est une arme à feu à fonc
 Nom | _Valeur_
 --- | ---
 Seuil Technologique | _100_
-Dommages Spatial | _1_
-Dommages Planétaires | _0_
+Dommage Spatial | _1_
+Dommage Planétaire | _0_
 Protection | _0_
 Fiablitité | _99_
 Coût Métaux | _1_
