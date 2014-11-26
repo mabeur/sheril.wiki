@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `ablativArmor-xxx` | arme | _Blindage Ablatif_ | [[met-I]]
+| `ablativArmor-xxx` | arme | _Blindage Ablatif_ | [[min-I]]
 
 
 ### Description
@@ -11,8 +11,8 @@ TBD
 Nom | _Valeur_
 --- | ---
 Seuil Technologique | _100_
-Dommages Spatial | _0_
-Dommages Planétaires | _0_
+Dommage Spatial | _0_
+Dommage Planétaire | _0_
 Protection | _1_
 Fiablitité | _99_
 Coût Métaux | _0_
