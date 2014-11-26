@@ -6,6 +6,8 @@ Basique | Intermédiaire | Avancée
 [[Connaissances Minérales | min-I]]  | [[Exploration Minérale et Organique | minorg-II]] | 
 [[Connaissances Organiques|org-I]] | [[Exploration Organique et Métallique | orgmet-II]]| 
 
+***
+
 ### Armes
 **Mono-ressource**
 
@@ -33,6 +35,8 @@ Métallique, Minérale et Organique |
 [[Canon à Plasma|plasmaCanon-xxx]] |
 
 
+***
+
 ### Nacelle
 **Mono-ressource**
 
@@ -53,6 +57,8 @@ Métallique, Minérale et Organique |
 [[Croiseur|cruiserHull-xxx]] |
 [[Station Spatiale|stationHull-xxx]] |
 
+
+***
 
 ### Support Spatial
 **Mono-ressource**
@@ -76,6 +82,8 @@ Métallique, Minérale et Organique |
 [[Module de Réparation|reparationMod-xxx]] |
 [[Nacelle de distorsion|warpDrive-xxx]] |
 
+
+***
 
 ### Support Planétaire
 **Mono-ressource**
