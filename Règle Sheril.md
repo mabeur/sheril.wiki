@@ -1,6 +1,4 @@
-# Règle Sheril
-
-## Technologies
+# Technologies
 * Canon Automatique
 * Impulsion Electro-Magnétique
 * Contre-Mesures
