@@ -5,8 +5,8 @@
 
 ### Description
 TBD
-
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
@@ -32,3 +32,17 @@ Capacité Réparation de Vaisseaux | _0_
 Génération de points de recherche | _0_
 Tonnage Maximum Additionel Supporté (TMAS) | _10000_
 Portée Radar | _0_
+
+### Caractéristiques fondamentales
+`Ces caractéristiques sont contantes quelque soit le niveau de la technologie`
+
+Nom | _Valeur_
+--- | ---
+Type de plan | _Plan Spatial Militaire_
+Vitesse | _1_
+Combativité | _15_
+Portée | _15_
+Autonomie | _0_
+Tonnage Max de Composants de type "Armes" (TMCA) | _60_
+Tonnage Max de Composants de type "Support" (TMCS) | _100_
+
