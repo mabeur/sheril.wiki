@@ -35,7 +35,7 @@ Tonnage Max Composants (TMC) | _10_
 Portée Radar | _0_
 
 
-### Caractéristiques constantes
+### Caractéristiques fondamentales
 `Ces caractéristiques sont contantes quelque soit le niveau de la technologie`
 
 Nom | _Valeur_
@@ -45,6 +45,6 @@ Vitesse | _11_
 Combativité | _9_
 Portée | _0_
 Autonomie | _3_
-Tonnage Max de Composants de type "Armes" (TMCA) | _30%_
-Tonnage Max de Composants de type "Support" (TMCS) | _100%_
+Tonnage Max de Composants de type "Armes" (TMCA) | _60_
+Tonnage Max de Composants de type "Support" (TMCS) | _20_
 
