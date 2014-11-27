@@ -43,8 +43,7 @@ Métallique, Minérale et Organique |
 Métallique | Minérale | Organique
 --- | --- | ---
 [[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
-[[Bunker|bunkerMet-xxx]] | [[Bunker|bunkerMin-xxx]] | [[Bunker|bunkerOrg-xxx]]
-[[Outpost|outpostMet-xxx]] | [[Outpost|outpostMin-xxx]] | [[Oustpost|outpostOrg-xxx]]
+[[Base|baseMet-xxx]] | [[Base|baseMin-xxx]] | [[Base|baseOrg-xxx]]
 
 
 **Bi-ressource**
@@ -52,8 +51,8 @@ Métallique | Minérale | Organique
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
 [[Auxiliaire|supportHull-xxx]] | [[Destroyer|destroyerHull-xxx]] | [[Envahisseur|invaderHull-xxx]]
-[[Base|baseMetMin-xxx]] | [[Base|baseMinOrg-xxx]] | [[Base|baseOrgMet-xxx]]
-[[Centre|centreMetMin-xxx]] | [[Centre|centreMinOrg-xxx]] | [[Centre|centreOrgMet-xxx]]
+
+[[Complexe Civil|civilComplex-xxx]] | [[Complexe Militaire|miliComplex-xxx]] | [[Centre|centreOrgMet-xxx]]
 
 **Multi-ressource**
 
@@ -61,8 +60,8 @@ Métallique, Minérale et Organique |
 --- |
 [[Croiseur|cruiserHull-xxx]] |
 [[Station Spatiale|stationHull-xxx]] |
-[[Complexe Militaire|miliComplex-xxx]] |
-[[Complexe Civil|civilComplex-xxx]] |
+
+
 
 ***
 
