@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `patrollerMinHull-xxx` | arme | _Patrouilleur_ | [[min-I]]
+| `patrollerMinHull-xxx` | [[plateforme]] | _Patrouilleur_ | [[min-I]]
 
 
 ### Description
