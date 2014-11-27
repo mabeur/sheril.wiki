@@ -45,4 +45,4 @@ Combativité | _5_
 Portée | _10_
 Autonomie | _5_
 Tonnage Max de Composants de type "Armes" (TMCA) | _10_
-Tonnage Max de Composants de type "Support" (TMCS) | _100_
+Tonnage Max de Composants de type "Support" (TMCS) | _70_
