@@ -1,12 +1,13 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `cruiserHull-xxx` | plateforme | _Croiseur_ | [[metminorg-III]]
+| `cruiserHull-xxx` | [[plateforme]] | _Croiseur_ | [[metminorg-III]]
 
 
 ### Description
 TBD
 
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
