@@ -1,12 +1,13 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `invaderHull-xxx` | plateforme | _Envahisseur_ | [[orgmet-II]]
+| `invaderHull-xxx` | [[plateforme]] | _Envahisseur_ | [[orgmet-II]]
 
 
 ### Description
 TBD
 
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
