@@ -61,11 +61,9 @@ Métallique, Minérale et Organique |
 [[Croiseur|cruiserHull-xxx]] |
 [[Station Spatiale|stationHull-xxx]] |
 
-
-
 ***
 
-### Support Spatial
+### Energie
 **Mono-ressource**
 
 Métallique | Minérale | Organique
@@ -76,16 +74,37 @@ Métallique | Minérale | Organique
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Réacteur diamétrique|diametricDrive-xxx]] | [[Module de Construction|constructionMod-xxx]] | [[Brouilleur|jammer-xxx]]
+[[Réacteur diamétrique|diametricDrive-xxx]] | [[Réacteur à propulsion inertielle|inertialDrive-xxx]] | [[Voile différentielle|differentialSail-xxx]]
+
+**Multi-ressource**
+
+Métallique, Minérale et Organique | 
+--- |
+[[Nacelle de distorsion|warpDrive-xxx]] |
+
+***
+
+### Support Spatial
+**Mono-ressource**
+
+Métallique | Minérale | Organique
+--- | --- | ---
+ |  | 
+
+**Bi-ressource**
+
+Métallique et Minérale | Minérale et Organique | Organique et Métallique
+--- | --- | ---
+[[module de recherche|researchMod-xxx]] | [[Module de Construction|constructionMod-xxx]] | [[Brouilleur|jammer-xxx]]
 [[Scanner|scanner-xxx]] |  | [[Module d’habitation|habitationMod-xxx]]
-[[module de recherche|researchMod-xxx]] |  | 
+
 
 **Multi-ressource**
 
 Métallique, Minérale et Organique | 
 --- |
 [[Module de Réparation|reparationMod-xxx]] |
-[[Nacelle de distorsion|warpDrive-xxx]] |
+
 
 
 ***
