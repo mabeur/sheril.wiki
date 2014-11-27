@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `atomicDrive-xxx` | [[energie]] | _Réacteur atomique_ | [[orgmet-II]]
+| `atomicDrive-xxx` | [[energie]] | _Réacteur atomique_ | [[min-I]]
 
 
 ### Description
