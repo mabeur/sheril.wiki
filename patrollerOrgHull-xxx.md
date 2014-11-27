@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `patrollerOrgHull-xxx` | [[Plateforme]] | _Patrouilleur_ | [[org-I]]
+| `patrollerOrgHull-xxx` | [[plateforme]] | _Patrouilleur_ | [[org-I]]
 
 
 ### Description
