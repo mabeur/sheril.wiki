@@ -37,18 +37,23 @@ Métallique, Minérale et Organique |
 
 ***
 
-### Nacelles
+### Plateformes et Infrastructures
 **Mono-ressource**
 
 Métallique | Minérale | Organique
 --- | --- | ---
 [[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
+[[Bunker|bunkerMet-xxx]] | [[Bunker|bunkerMin-xxx]] | [[Bunker|bunkerOrg-xxx]]
+[[Centre|centreMet-xxx]] | [[Centre|centreMin-xxx]] | [[Centre|centreOrg-xxx]]
+
 
 **Bi-ressource**
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
 [[Auxiliaire|supportHull-xxx]] | [[Destroyer|destroyerHull-xxx]] | [[Envahisseur|invaderHull-xxx]]
+[[Base|baseMetMin-xxx]] | [[Base|baseMinOrg-xxx]] | [[Base|baseOrgMet-xxx]]
+[[Centre|centreMetMin-xxx]] | [[Centre|centreMinOrg-xxx]] | [[Centre|centreOrgMet-xxx]]
 
 **Multi-ressource**
 
@@ -56,7 +61,8 @@ Métallique, Minérale et Organique |
 --- |
 [[Croiseur|cruiserHull-xxx]] |
 [[Station Spatiale|stationHull-xxx]] |
-
+[[Complexe Militaire|miliComplex-xxx]] |
+[[Complexe Civil|civilComplex-xxx]] |
 
 ***
 
