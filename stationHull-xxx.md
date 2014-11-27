@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `stationHull-xxx` | plateforme | _Station Spatiale_ | [[metminorg-III]]
+| `stationHull-xxx` |  [[plateforme]] | _Station Spatiale_ | [[metminorg-III]]
 
 
 ### Description
