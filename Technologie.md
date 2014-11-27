@@ -114,17 +114,17 @@ Métallique, Minérale et Organique |
 
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Atelier Met|metShipyard-xxx]] | [[Atelier Min|minShipyard-xxx]] | [[Atelier Org|orgShipyard-xxx]]
-[[Usine MetMin|metminFactory-xxx]] | [[Usine MinOrg|minorgFactory-xxx]] | [[Usine OrgMet|orgmetFactory-xxx]]
-[[Laboratoire d'Etudes Métalliques|metLab-xxx]] | [[Laboratoire d’Etudes Minérales|minLab-xxx]] | [[Laboratoire d’études organiques|orgLab-xxx]]
-[[Mine|metMine-xxx]] | [[Carrière|minMine-xxx]] | [[Exploitation|orgMine-xxx]]
+[[Atelier|metShipyard-xxx]] | [[Atelier|minShipyard-xxx]] | [[Atelier|orgShipyard-xxx]]
+[[Usine|metFactory-xxx]] | [[Usine|minFactory-xxx]] | [[Usine|orgFactory-xxx]]
+[[Laboratoire|metLab-xxx]] | [[Laboratoire |minLab-xxx]] | [[Laboratoire|orgLab-xxx]]
+[[Mine|metMine-xxx]] | [[Mine|minMine-xxx]] | [[Mine|orgMine-xxx]]
 
 **Bi-ressource**
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Centre d’Assemblage|metminShipyard-xxx]] | [[Atelier Spatial|minorgShipyard-xxx]] | [[Dock|orgmetShipyard-xxx]]
-[[Observatoire des métaux et minéraux|metminLab-xxx]] | [[Observatoire des minéraux et organiques |minorgLab-xxx]] | [[Observatoire des organiques et métaux|orgmetLab-xxx]]
+[[Centre d’Assemblage|metminShipyard-xxx]] | [[Centre d’Assemblage|minorgShipyard-xxx]] | [[Centre d’Assemblage|orgmetShipyard-xxx]]
+[[Complexe Industriel|metminIndusCenter-xxx]] | [[Complexe Industriel |minorgIndusCenter-xxx]] | [[Complexe Industriel|orgmetIndusCenter-xxx]]
 [[Centre de Réparation|metRepaCenter-xxx]] | [[Centre de Vitalisation|minRepaCenter-xxx]] | [[Centre de régénération|orgRepaCenter-xxx]]
  | [[Radar|radar-xxx]] | 
 
