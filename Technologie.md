@@ -44,7 +44,7 @@ Métallique | Minérale | Organique
 --- | --- | ---
 [[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
 [[Bunker|bunkerMet-xxx]] | [[Bunker|bunkerMin-xxx]] | [[Bunker|bunkerOrg-xxx]]
-[[Centre|centreMet-xxx]] | [[Centre|centreMin-xxx]] | [[Centre|centreOrg-xxx]]
+[[Outpost|outpostMet-xxx]] | [[Outpost|outpostMin-xxx]] | [[Oustpost|outpostOrg-xxx]]
 
 
 **Bi-ressource**
