@@ -48,3 +48,4 @@ Autonomie | _3_
 Tonnage Max de Composants de type "Armes" (TMCA) | _60_
 Tonnage Max de Composants de type "Support" (TMCS) | _20_
 
+
