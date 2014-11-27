@@ -1,12 +1,13 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `supportHull-xxx` | arme | _Auxiliaire_ | [[metmin-II]]
+| `supportHull-xxx` | [[plateforme]] | _Auxiliaire_ | [[metmin-II]]
 
 
 ### Description
 TBD
 
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
