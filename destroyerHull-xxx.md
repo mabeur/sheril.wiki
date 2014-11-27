@@ -30,5 +30,19 @@ Capacité Production de Fibres | _0_
 Propulsion | _0_
 Capacité Réparation de Vaisseaux | _0_
 Génération de points de recherche | _0_
-Tonnage Maximum Additionel Supporté (TMAS) | _100_
+Tonnage Max Composants | _100_
 Portée Radar | _0_
+
+
+### Caractéristiques fondamentales
+`Ces caractéristiques sont contantes quelque soit le niveau de la technologie`
+
+Nom | _Valeur_
+--- | ---
+Type de plan | _Plan Spatial Militaire_
+Vitesse | _9_
+Combativité | _11_
+Portée | _11_
+Autonomie | _5_
+Tonnage Max de Composants de type "Armes" (TMCA) | _70_
+Tonnage Max de Composants de type "Support" (TMCS) | _10_
