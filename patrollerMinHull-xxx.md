@@ -6,7 +6,8 @@
 ### Description
 TBD
 
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
