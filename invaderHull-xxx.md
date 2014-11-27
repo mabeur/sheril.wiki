@@ -1,0 +1,34 @@
+| Code | Genre | Nom complet | Pré-requis |
+--- | --- | --- | ---
+| `invaderHull-xxx` | plateforme | _Envahisseur_ | [[orgmet-II]]
+
+
+### Description
+TBD
+
+### Caractéristiques
+
+Nom | _Valeur_
+--- | ---
+Seuil Technologique | _200_
+Dommage Spatial | _0_
+Dommage Planétaire | _0_
+Protection | _0_
+Fiablitité | _100_
+Coût Métaux | _10_
+Coût Minéraux | _0_
+Coût Organiques | _10_
+Coût Centaures | _1_
+Tonnage | _100_
+
+Nom | _Valeur_
+--- | ---
+Capacité Production de Vaisseaux | _0_
+Capacité Production de Métaux | _0_
+Capacité Production de Minéraux | _0_
+Capacité Production de Fibres | _0_
+Propulsion | _0_
+Capacité Réparation de Vaisseaux | _0_
+Génération de points de recherche | _0_
+Tonnage Maximum Additionel Supporté (TMAS) | _100_
+Portée Radar | _0_
