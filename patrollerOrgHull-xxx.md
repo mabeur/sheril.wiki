@@ -30,5 +30,19 @@ Capacité Production de Fibres | _0_
 Propulsion | _0_
 Capacité Réparation de Vaisseaux | _0_
 Génération de points de recherche | _0_
-Tonnage Maximum supporté | _10_
+Tonnage Maximum Composants (TMC)| _10_
 Portée Radar | _0_
+
+
+### Caractéristiques constantes
+`Ces caractéristiques sont contantes quelque soit le niveau de la technologie`
+
+Nom | _Valeur_
+--- | ---
+Type de plan | _Plan Spatial Militaire_
+Vitesse | _11_
+Combativité | _9_
+Portée | _0_
+Autonomie | _3_
+Tonnage Max de Composants de type "Armes" (TMCA) | _30%_
+Tonnage Max de Composants de type "Support" (TMCS) | _100%_
