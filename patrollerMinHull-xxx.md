@@ -42,7 +42,7 @@ Nom | _Valeur_
 Type de plan | _Plan Spatial Militaire_
 Vitesse | _11_
 Combativité | _9_
-Portée | _0_
+Portée | _9_
 Autonomie | _3_
 Tonnage Max de Composants de type "Armes" (TMCA) | _60_
 Tonnage Max de Composants de type "Support" (TMCS) | _20_
