@@ -1,6 +1,6 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `patrollerMetHull-xxx` | arme | _Patrouilleur_ | [[met-I]]
+| `patrollerMetHull-xxx` | [[plateforme]] | _Patrouilleur_ | [[met-I]]
 
 
 ### Description
