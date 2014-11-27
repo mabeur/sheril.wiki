@@ -1,12 +1,13 @@
 | Code | Genre | Nom complet | Pré-requis |
 --- | --- | --- | ---
-| `destroyerHull-xxx` | arme | _Destroyer_ | [[minorg-II]]
+| `destroyerHull-xxx` | [[plateforme]] | _Destroyer_ | [[minorg-II]]
 
 
 ### Description
 TBD
 
-### Caractéristiques
+### Caractéristiques de référence
+`Ces références sont utilisées pour calculer les caractéristiques réelles qui dépendent du niveau de la technologie.`
 
 Nom | _Valeur_
 --- | ---
