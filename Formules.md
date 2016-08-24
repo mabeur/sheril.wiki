@@ -55,7 +55,7 @@ seuilModif | _=(dmgSpaModif + dmgPlaModif + protecModif + fiabModif + supportMod
 
 Nom Complet | _Formules_
 --- | ---
-seuil | _=seuilBase*INT((POWER(niveau;2)+POWER(MAX(seuilModif;1);2)))_
+seuil | _=seuilBase x INT((POWER(niveau;2)+POWER(MAX(seuilModif;1);2)))_
 dmgSpa | _=INT(IF(dmgSpaBase=0;0;dmgSpaBase x Niveau x (LN(resourcesModif)+1)))_
 dmgPla | _=INT(IF(dmgPlaBase=0;0;dmgPlaBase x Niveau x (LN(resourcesModif)+1)))_
 protec| _=INT(IF(protecBase=0;0;protecBase x Niveau x (LN(resourcesModif)+1)))_
