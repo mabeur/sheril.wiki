@@ -1,29 +1,29 @@
 # Caractéristiques de base
 
-Nom Complet | _code_
---- | ---
-Seuil Technologique | _seuilBase_
-Dommage Spatial | _dmgSpaBase_
-Dommage Planétaire | _dmgPlaBase_
-Protection | _protecBase_
-Fiablitité | _fiabBase_
-Coût Métaux | _metBase_
-Coût Minéraux | _minBase_
-Coût Organiques | _orgBase_
-Coût Centaures | _cenBase_
-Tonnage | _tonBase_
+Nom Complet | _code_ | coeff
+--- | --- | ---
+Seuil Technologique | _seuilBase_ | coeffSeuil = 0
+Dommage Spatial | _dmgSpaBase_ | coeffDmgSpa = 1
+Dommage Planétaire | _dmgPlaBase_ | coeffDmgPla = 1
+Protection | _protecBase_ | coeffProtec = 1
+Fiablitité | _fiabBase_ | coeffFiab = 0,01
+Coût Métaux | _metBase_ | coeffMet = 1
+Coût Minéraux | _minBase_ | coeffMin = 1
+Coût Organiques | _orgBase_ | coeffOrg = 1
+Coût Centaures | _cenBase_ | coeffCen = 0,01
+Tonnage | _tonBase_ | coeffTon = 0,005
 
-Nom Complet | _Code_
---- | ---
-Capacité Production de Vaisseaux | _prodScBase_
-Capacité Production de Métaux | _prodMetBase_
-Capacité Production de Minéraux | _prodMinBase_
-Capacité Production de Fibres | _prodOrgBase_
-Propulsion | _propBase_
-Capacité Réparation de Vaisseaux | _repaScBase_
-Génération de points de recherche | _prodRechBase_
-Tonnage Maximum (Nacelle) | _structureBase_
-Portée Radar | _detectionBase_
+Nom Complet | _Code_ | coeff
+--- | --- | ---
+Capacité Production de Vaisseaux | _prodScBase_ | coeffProdSc = 0,1
+Capacité Production de Métaux | _prodMetBase_ | coeffProdMet = 0,1
+Capacité Production de Minéraux | _prodMinBase_ | coeffProdMin = 0,1
+Capacité Production de Fibres | _prodOrgBase_ | coeffProdOrg = 0,1
+Propulsion | _propBase_ | coeffProp = 0,1
+Capacité Réparation de Vaisseaux | _repaScBase_ | coeffRepaSc = 0,1
+Génération de points de recherche | _prodRechBase_ | coeffProdRech = 0,01
+Tonnage Maximum (Nacelle) | _structureBase_ | coeffStructure = 0,1
+Portée Radar | _detectionBase_ | coeffDetection = 0,1
 
 
 # Calcul en fonction du niveau
