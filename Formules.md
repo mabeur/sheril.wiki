@@ -25,23 +25,47 @@ Génération de points de recherche | _prodRechBase_ | coeffProdRech = 0,01
 Tonnage Maximum (Nacelle) | _structureBase_ | coeffStructure = 0,1
 Portée Radar | _detectionBase_ | coeffDetection = 0,1
 
+# Caractéristiques modifiées
+Code | _Formule_
+--- | ---
+seuilModif | _=seuil x coeffSeuil_
+dmgSpaModif | _=dmgSpa x coeffDmgSpa_
+dmgPlaModif | _=dmgPla x coeffDmgPla_
+protecModif| _=protec x coeffProtec_
+fiabModif| _=fiab x coeffFiab_
+metModif | _=met x coeffMet_
+minModif | _=min x coeffMin_
+orgModif | _=org x coeffOrg_
+cenModif | _=cen x coeffCen_
+tonModif | _=ton x coeffTon_
+prodScModif | _=prodSc x coeffProdSc_
+prodMetModif | _=prodMet x coeffProdMet_
+prodMinModif | _=prodMin x coeffProdMin_
+prodOrgModif | _=prodOrg x coeffProdOrg_
+propModif | _=prop x coeffProp_
+repaScModif | _=repaSc x coeffRepaSc_
+prodRechModif | _=prodRech x coeffProdRech
+structureModif | _=structure x coeffStructure_
+detectionModif | _=detection x coeffDetection_
+resourcesModif| _=metModif +minModif +orgModif + cenModif_
+supportModif| _=(prodScModif + +prodRechModif + +prodMetModif + + prodMinModif + prodOrgModif + + propModif + repaScModif + structureModif + detectionModif )_
+seuilModif| _=(dmgSpaModif + dmgPlaModif + protecModif + fiabModif + supportModif)/(resourcesModif + tonModif)_
 
 # Calcul en fonction du niveau
 
 Nom Complet | _Formules_
 --- | ---
-seuil | _=seuilBase*INT((POWER(niveau;2)+POWER(MAX(modifSeuil;1);2)))_
-dmgSpa | _=INT(IF(dmgSpaBase=0;0;dmgSpaBase*Niveau*(LN(1*met+1*min+1*org+0,01*cen)+1)))_
-dmgPla | _=INT(IF(dmgPlaBase=0;0;dmgPlaBase*Niveau*(LN(1*met+1*min+1*org+0,01*cen)+1)))_
-protec| _=INT(IF(protecBase=0;0;protecBase*Niveau*(LN(1*met+1*min+1*org+0,01*cen)+1)))_
+seuil | _=seuilBase*INT((POWER(niveau;2)+POWER(MAX(seuilModif;1);2)))_
+dmgSpa | _=INT(IF(dmgSpaBase=0;0;dmgSpaBase*Niveau*(LN(resourcesModif)+1)))_
+dmgPla | _=INT(IF(dmgPlaBase=0;0;dmgPlaBase*Niveau*(LN(resourcesModif)+1)))_
+protec| _=INT(IF(protecBase=0;0;protecBase*Niveau*(LN(resourcesModif)+1)))_
 fiab| _=MIN(fiabBase+INT(LN(1+niveau));100)_
 met | _=IF(metBase=0;0;INT(LN((1+niveau)))+metBase)_
 min | _=IF(minBase=0;0;INT(LN((1+niveau)))+minBase)_
 org | _=IF(orgBase=0;0;INT(LN((1+niveau)))+orgBase)_
 cen | _=INT(niveau*2+modifSupport)_
-ton | _=INT(tonBase+0,1*niveau+modifSupport)_
-modifSupport | _=(0,1*prodSc+0,01*prodRech+0,1*prodMet+0,1*prodMin+0,1*prodOrg+0,1*prop+0,1*repaSc+0,1*structure+0,1*detection)/(1+0,01*niveau)_
-modifSeuil | _=(1*dmgSpa+1*dmgPla+1*protec+0,01*fiab+0,1*prodSc+0,01*prodRech+0,1*prodMet+0,1*prodMin+0,1*prodOrg+0,1*prop+0,1*repaSc+0,1*structure+0,1*detection)/(1*min+1*met+1*org+0,01*cen+0,005*ton)_
+ton | _=INT(tonBase+0,1*niveau+supportModif/(1+0,01*niveau))_
+
 
 Nom Complet | _Formules (en cours de validation)_
 --- | ---
@@ -52,5 +76,5 @@ prodOrg | _=INT(IF(prodOrgBase=0;0;prodOrgBase*niveau*(LN(1*min+1*met+1*org)+1))
 prop| _=INT(IF(propBase=0;0;prop*niveau*(LN(1*min+1*met+1*org)+1)))_
 repaSc | _=INT(IF(repaScBase=0;0;repaScBase*niveau*(LN(1*min+1*met+1*org)+1)))_
 prodRech | _=INT(IF(prodRechBase=0;0;prodRech*niveau*(LN(1*min+1*met+1*org)+1)))_
-Tonnage Maximum (Nacelle) | _voir tableau spécifique_
-Portée Radar | _voir tableau spécifique_
+structure | _voir tableau spécifique_
+detection | _voir tableau spécifique_
