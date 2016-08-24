@@ -3,3 +3,5 @@
 [Technologie](https://github.com/mabeur/sheril/wiki/Technologie)
 
 [Plateformes et infrastructures](https://github.com/mabeur/sheril/wiki/Technologie#plateformes-et-infrastructures)
+
+[Calcul des caractéristiques](https://github.com/mabeur/sheril/wiki/Formules)
