@@ -64,6 +64,10 @@ Métallique, Minérale et Organique |
 ***
 
 ### Energie
+
+[[Tableau|energieSummary]] comparatif des caractéristiques de base des différents moteurs
+
+
 **Mono-ressource**
 
 Métallique | Minérale | Organique
