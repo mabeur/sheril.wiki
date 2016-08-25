@@ -16,7 +16,7 @@ Dommage Spatial | _0_
 Dommage Planétaire | _0_
 Protection | _0_
 Fiablitité | _100_
-Coût Métaux | _1_
+Coût Métaux | _10_
 Coût Minéraux | _0_
 Coût Organiques | _0_
 Coût Centaures | _1_
