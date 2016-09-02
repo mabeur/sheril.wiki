@@ -1,3 +1,21 @@
+# Systèmes et Planètes
+
+Un système possède une paire de coordonnées (X,Y).
+
+Il est constitué d'une ou plusieurs planètes (jusqu'à 20).
+
+
+# Démographie
+
+Chaque planète d'un système est [[colonisée | colinisation]] par une (et une seule) [[race|races]]. Plusieurs races ne peuvent cohabiter sur la même [[planète | planète]]. Quoique peu probable, il n'est pas impossible que sur un même système, des planètes soient colonisées par des races différentes.
+
+Chaque planète peut accueillir une population maximale, qui se situe entre 1000 et 10000 millions d'individus lors de la création de l' [[univers | univers]]. La terraformation permet d'augmenter cette capacité maximale, à raison de +7% par niveau de terraformation.
+
+A la création de l'univers, chaque planète possède une population initiale de 100 millions d'individus. Cette population augmente automatiquement de 10% par tour (15% si la planète a été [[terraformée | terraformation]] lors du tour), avec un minimum de 100 millions d'individus en plus par tour.
+
+
+
+
 ### Administration
 
 Population
