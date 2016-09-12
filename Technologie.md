@@ -1,3 +1,23 @@
+#Arbre Technologique
+Les technologies sont regroupées en genres. Chaque genre possède des technologies des royaumes métallique, minéral et organique (ou une combinaison de ces royaumes).
+
+Les [[maîtrises | Maîtrise]] regroupent toutes les technologies qui représente une aptitude du commandant. Ces technologies ne peuvent être "construites" ou "produites" car elles représentent un savoir immatériel.
+
+Les [[armes | Arme]] regroupent les technologies pouvant infliger ou se protéger des dommages.
+
+Les technologies du genre [[production | Production]] rassemblent la production de ressources (métalliques, minérales, organiques), de points de recherche, de vaisseaux et de points de construction.
+
+Les technologies [[support | Support]] regroupent les applications de propulsion, d'énergie, de détection, de réparation, de boruillage, etc.
+
+Les [[plateformes | Plateforme]] représentent les coques des vaisseaux ou les structures des bâtiments qui supportent les différents modules (armes, production, habitation, stockage).
+
+Les technologies du genre [[peuplement | Peuplement]] rassemblent les modules de vie et d'habitation.
+
+Les technologies de [[stockage | Stockage]] regroupent les différents cargos, containers et autres moyens de stockage des ressources métalliques, minérales et organiques.
+
+
+
+
 ### Maîtrises
 
 Basique | Intermédiaire | Avancée
