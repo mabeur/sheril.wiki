@@ -99,7 +99,8 @@ Métallique | Minérale | Organique
 [[Chantier Naval Métallique|shipyardMet-xxx]] | [[Chantier Naval Minéral|shipyardMin-xxx]] | [[Chantier Naval Organique|shipyardOrg-xxx]]
 [[Usine Métallique|factoryMet-xxx]] | [[Usine Minérale|factoryMin-xxx]] | [[Usine Organique|factoryOrg-xxx]]
 [[Laboratoire Métallique|labMet-xxx]] | [[Laboratoire Minéral|labMet-xxx]] | [[Laboratoire Organique|labMet-xxx]]
-[[Atelier Métallique |reparationMet-xxx]] | [[Atelier Minéral|reparationMin-xxx]] | [[Atelier Organique|reparationOrg-xxx]]
+[[Atelier |reparationMet-xxx]] | [[Centre de vitalisation|reparationMin-xxx]] | [[Centre de régénération
+|reparationOrg-xxx]]
 
 **Bi-ressource**
 
