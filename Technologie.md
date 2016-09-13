@@ -94,10 +94,12 @@ Métallique, Minérale et Organique |
 
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Atelier|metShipyard-xxx]] | [[Atelier|minShipyard-xxx]] | [[Atelier|orgShipyard-xxx]]
-[[Usine|metFactory-xxx]] | [[Usine|minFactory-xxx]] | [[Usine|orgFactory-xxx]]
-[[Laboratoire|metLab-xxx]] | [[Laboratoire |minLab-xxx]] | [[Laboratoire|orgLab-xxx]]
-[[Mine|metMine-xxx]] | [[Mine|minMine-xxx]] | [[Mine|orgMine-xxx]]
+[[Mine|extractionMet-xxx]] | [[Carrière|extractionMin-xxx]] | [[Champ|extractionOrg-xxx]]
+[[Conteneur Métallique|stockageMet-xxx]] | [[Conteneur Minéral|stockageMin-xxx]] | [[Conteneur Organique|stockageOrg-xxx]]
+[[Chantier Naval Métallique|shipyardMet-xxx]] | [[Chantier Naval Minéral|shipyardMin-xxx]] | [[Chantier Naval Organique|shipyardOrg-xxx]]
+[[Usine Métallique|factoryMet-xxx]] | [[Usine Minérale|factoryMin-xxx]] | [[Usine Organique|factoryOrg-xxx]]
+[[Laboratoire Métallique|labMet-xxx]] | [[Laboratoire Minéral|labMet-xxx]] | [[Laboratoire Organique|labMet-xxx]]
+[[Atelier Métallique |reparationMet-xxx]] | [[Atelier Minéral|reparationMin-xxx]] | [[Atelier Organique|reparationOrg-xxx]]
 
 **Bi-ressource**
 
