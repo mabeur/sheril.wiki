@@ -1,4 +1,7 @@
 #Arbre Technologique
+
+[[template|technotemplate]]
+
 Les technologies sont regroupées en genres. Chaque genre possède des technologies des royaumes métallique, minéral et organique (ou une combinaison de ces royaumes).
 
 Les [[maîtrises | Maîtrise]] regroupent toutes les technologies qui représente une aptitude du commandant. Ces technologies ne peuvent être "construites" ou "produites" car elles représentent un savoir immatériel.
