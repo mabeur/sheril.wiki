@@ -1,22 +1,22 @@
 #Arbre Technologique
 
-[[template|technotemplate]]
+[template](technotemplate)
 
 Les technologies sont regroupées en genres. Chaque genre possède des technologies des royaumes métallique, minéral et organique (ou une combinaison de ces royaumes).
 
-Les [[maîtrises | Maîtrise]] regroupent toutes les technologies qui représente une aptitude du commandant. Ces technologies ne peuvent être "construites" ou "produites" car elles représentent un savoir immatériel.
+Les [maîtrises ]( Maîtrise) regroupent toutes les technologies qui représente une aptitude du commandant. Ces technologies ne peuvent être "construites" ou "produites" car elles représentent un savoir immatériel.
 
-Les [[armes | Arme]] regroupent les technologies pouvant infliger ou se protéger des dommages.
+Les [armes ]( Arme) regroupent les technologies pouvant infliger ou se protéger des dommages.
 
-Les technologies du genre [[production | Production]] rassemblent la production de ressources (métalliques, minérales, organiques), de points de recherche, de vaisseaux et de points de construction.
+Les technologies du genre [production ]( Production) rassemblent la production de ressources (métalliques, minérales, organiques), de points de recherche, de vaisseaux et de points de construction.
 
-Les technologies [[support | Support]] regroupent les applications de propulsion, d'énergie, de détection, de réparation, de boruillage, etc.
+Les technologies [support ]( Support) regroupent les applications de propulsion, d'énergie, de détection, de réparation, de boruillage, etc.
 
-Les [[plateformes | Plateforme]] représentent les coques des vaisseaux ou les structures des bâtiments qui supportent les différents modules (armes, production, habitation, stockage).
+Les [plateformes ]( Plateforme) représentent les coques des vaisseaux ou les structures des bâtiments qui supportent les différents modules (armes, production, habitation, stockage).
 
-Les technologies du genre [[peuplement | Peuplement]] rassemblent les modules de vie et d'habitation.
+Les technologies du genre [peuplement ]( Peuplement) rassemblent les modules de vie et d'habitation.
 
-Les technologies de [[stockage | Stockage]] regroupent les différents cargos, containers et autres moyens de stockage des ressources métalliques, minérales et organiques.
+Les technologies de [stockage ]( Stockage) regroupent les différents cargos, containers et autres moyens de stockage des ressources métalliques, minérales et organiques.
 
 
 
@@ -25,24 +25,24 @@ Les technologies de [[stockage | Stockage]] regroupent les différents cargos, c
 
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Patrouilleur|patrollerMetHull-xxx]] | [[Patrouilleur|patrollerMinHull-xxx]] | [[Patrouilleur|patrollerOrgHull-xxx]]
-[[Base|baseMet-xxx]] | [[Base|baseMin-xxx]] | [[Base|baseOrg-xxx]]
+[Patrouilleur](patrollerMetHull-xxx) | [Patrouilleur](patrollerMinHull-xxx) | [Patrouilleur](patrollerOrgHull-xxx)
+[Base](baseMet-xxx) | [Base](baseMin-xxx) | [Base](baseOrg-xxx)
 
 
 **Bi-ressource**
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Auxiliaire|supportHull-xxx]] | [[Destroyer|destroyerHull-xxx]] | [[Envahisseur|invaderHull-xxx]]
+[Auxiliaire](supportHull-xxx) | [Destroyer](destroyerHull-xxx) | [Envahisseur](invaderHull-xxx)
 
-[[Complexe Civil|civilComplex-xxx]] | [[Complexe Militaire|miliComplex-xxx]] | [[Centre|centreOrgMet-xxx]]
+[Complexe Civil](civilComplex-xxx) | [Complexe Militaire](miliComplex-xxx) | [Centre](centreOrgMet-xxx)
 
 **Multi-ressource**
 
 Métallique, Minérale et Organique | 
 --- |
-[[Croiseur|cruiserHull-xxx]] |
-[[Station Spatiale|stationHull-xxx]] |
+[Croiseur](cruiserHull-xxx) |
+[Station Spatiale](stationHull-xxx) |
 
 ***
 
@@ -51,19 +51,19 @@ Métallique, Minérale et Organique |
 
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Moteur Ionique|ionDrive-xxx]] | [[Réacteur atomique|atomicDrive-xxx]] | [[Voile photo-organique|photoOrganicSail-xxx]]
+[Moteur Ionique](ionDrive-xxx) | [Réacteur atomique](atomicDrive-xxx) | [Voile photo-organique](photoOrganicSail-xxx)
 
 **Bi-ressource**
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Réacteur diamétrique|diametricDrive-xxx]] | [[Réacteur à propulsion inertielle|inertialDrive-xxx]] | [[Voile différentielle|differentialSail-xxx]]
+[Réacteur diamétrique](diametricDrive-xxx) | [Réacteur à propulsion inertielle](inertialDrive-xxx) | [Voile différentielle](differentialSail-xxx)
 
 **Multi-ressource**
 
 Métallique, Minérale et Organique | 
 --- |
-[[Nacelle de distorsion|warpDrive-xxx]] |
+[Nacelle de distorsion](warpDrive-xxx) |
 
 ***
 
@@ -78,15 +78,15 @@ Métallique | Minérale | Organique
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[module de recherche|researchMod-xxx]] | [[Module de Construction|constructionMod-xxx]] | [[Brouilleur|jammer-xxx]]
-[[Scanner|scanner-xxx]] |  | [[Module d’habitation|habitationMod-xxx]]
+[module de recherche](researchMod-xxx) | [Module de Construction](constructionMod-xxx) | [Brouilleur](jammer-xxx)
+[Scanner](scanner-xxx) |  | [Module d’habitation](habitationMod-xxx)
 
 
 **Multi-ressource**
 
 Métallique, Minérale et Organique | 
 --- |
-[[Module de Réparation|reparationMod-xxx]] |
+[Module de Réparation](reparationMod-xxx) |
 
 
 
@@ -97,26 +97,25 @@ Métallique, Minérale et Organique |
 
 Métallique | Minérale | Organique
 --- | --- | ---
-[[Mine|extractionMet-xxx]] | [[Carrière|extractionMin-xxx]] | [[Champ|extractionOrg-xxx]]
-[[Conteneur Métallique|stockageMet-xxx]] | [[Conteneur Minéral|stockageMin-xxx]] | [[Conteneur Organique|stockageOrg-xxx]]
-[[Chantier Naval Métallique|shipyardMet-xxx]] | [[Chantier Naval Minéral|shipyardMin-xxx]] | [[Chantier Naval Organique|shipyardOrg-xxx]]
-[[Usine Métallique|factoryMet-xxx]] | [[Usine Minérale|factoryMin-xxx]] | [[Usine Organique|factoryOrg-xxx]]
-[[Laboratoire d'Etudes Métalliques|labMet-xxx]] | [[Laboratoire d’Etudes Minérales|labMet-xxx]] | [[Laboratoire d'Etudes Organiques|labMet-xxx]]
-[[Atelier |reparationMet-xxx]] | [[Centre de vitalisation|reparationMin-xxx]] | [[Centre de régénération
-|reparationOrg-xxx]]
+[Mine](extractionMet-xxx) | [Carrière](extractionMin-xxx) | [Champ](extractionOrg-xxx)
+[Conteneur Métallique](stockageMet-xxx) | [Conteneur Minéral](stockageMin-xxx) | [Conteneur Organique](stockageOrg-xxx)
+[Chantier Naval Métallique](shipyardMet-xxx) | [Chantier Naval Minéral](shipyardMin-xxx) | [Chantier Naval Organique](shipyardOrg-xxx)
+[Usine Métallique](factoryMet-xxx) | [Usine Minérale](factoryMin-xxx) | [Usine Organique](factoryOrg-xxx)
+[Laboratoire d'Etudes Métalliques](labMet-xxx) | [Laboratoire d’Etudes Minérales](labMet-xxx) | [Laboratoire d'Etudes Organiques](labMet-xxx)
+[Atelier ](reparationMet-xxx) | [Centre de vitalisation](reparationMin-xxx) | [Centre de régénération](reparationOrg-xxx)
 
 **Bi-ressource**
 
 Métallique et Minérale | Minérale et Organique | Organique et Métallique
 --- | --- | ---
-[[Centre d’Assemblage|metminShipyard-xxx]] | [[Centre d’Assemblage|minorgShipyard-xxx]] | [[Centre d’Assemblage|orgmetShipyard-xxx]]
-[[Complexe Industriel|metminIndusCenter-xxx]] | [[Complexe Industriel |minorgIndusCenter-xxx]] | [[Complexe Industriel|orgmetIndusCenter-xxx]]
-[[Centre de Réparation|metRepaCenter-xxx]] | [[Centre de Vitalisation|minRepaCenter-xxx]] | [[Centre de régénération|orgRepaCenter-xxx]]
- | [[Radar|radar-xxx]] | 
+[Centre d’Assemblage](metminShipyard-xxx) | [Centre d’Assemblage](minorgShipyard-xxx) | [Centre d’Assemblage](orgmetShipyard-xxx)
+[Complexe Industriel](metminIndusCenter-xxx) | [Complexe Industriel ](minorgIndusCenter-xxx) | [Complexe Industriel](orgmetIndusCenter-xxx)
+[Centre de Réparation](metRepaCenter-xxx) | [Centre de Vitalisation](minRepaCenter-xxx) | [Centre de régénération](orgRepaCenter-xxx)
+ | [Radar](radar-xxx) | 
 
 **Multi-ressource**
 
 Métallique, Minérale et Organique | 
 --- |
-[[Centre d'Incubation|metminorgLab-xxx]] |
-[[Matrice de Production Universelle|metminorgShipyard-xxx]] |
+[Centre d'Incubation](metminorgLab-xxx) |
+[Matrice de Production Universelle](metminorgShipyard-xxx) |
